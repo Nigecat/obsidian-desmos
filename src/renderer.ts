@@ -56,20 +56,25 @@ export class Renderer {
         if (settings.cache.enabled) {
             if (settings.cache.location === CacheLocation.Memory && hash in plugin.graphCache) {
                 const data = plugin.graphCache[hash];
-                el.appendChild(parseSVG(data));
+                const svgElement = parseSVG(data);
+                svgElement.classList.add("desmos-graph");
+                el.appendChild(svgElement);
                 return;
             } else if (settings.cache.location === CacheLocation.Filesystem && settings.cache.directory) {
                 const adapter = plugin.app.vault.adapter;
-
+        
                 cacheFile = normalizePath(`${settings.cache.directory}/desmos-graph-${hash}.svg`);
                 // If this graph is in the cache
                 if (await adapter.exists(cacheFile)) {
                     const data = await adapter.read(cacheFile);
-                    el.appendChild(parseSVG(data));
+                    const svgElement = parseSVG(data);
+                    svgElement.classList.add("desmos-graph");
+                    el.appendChild(svgElement);
                     return;
                 }
             }
         }
+
 
         if (!plugin.settings.renderer) {
             // If the renderer is disabled, throw an error
