@@ -150,6 +150,13 @@ export class Renderer {
                     options.yAxisLabel = "${JSON.stringify(graphSettings.yAxisLabel ?? "").slice(1, -1)}";
                 }
 
+                if (${graphSettings.xAxisStep !== undefined}) {
+                    options.xAxisStep = ${graphSettings.xAxisStep};
+                }
+                if (${graphSettings.yAxisStep !== undefined}) {
+                    options.yAxisStep = ${graphSettings.yAxisStep};
+                }
+
                 options.xAxisScale = "${graphSettings.xAxisLogarithmic ? "logarithmic" : "linear"}";
                 options.yAxisScale = "${graphSettings.yAxisLogarithmic ? "logarithmic" : "linear"}";
 
