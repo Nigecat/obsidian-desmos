@@ -316,7 +316,9 @@ export class Graph {
                     case "left":
                     case "right":
                     case "width":
-                    case "height": {
+                    case "height":
+                    case "xAxisStep":
+                    case "yAxisStep": {
                         requiresValue();
 
                         // These fields can be simple math expressions (such as pi/2)

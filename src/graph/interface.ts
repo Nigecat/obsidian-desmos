@@ -29,6 +29,8 @@ export interface GraphSettings {
      *  If this is not specified, each equation will be a random {@link ColorConstant} (assigned by Desmos).
      */
     defaultColor?: Color;
+    xAxisStep?: number;
+    yAxisStep?: number;
 }
 
 export enum DegreeMode {
