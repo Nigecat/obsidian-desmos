@@ -353,6 +353,22 @@ export class Graph {
                         break;
                     }
 
+                    // Polar Mode
+                    case "polarMode": {
+                        if (!value) {
+                            (graphSettings[key] as boolean) = false;
+                        } else {
+                            const lower = value.toLowerCase();
+                            if (lower !== "true" && lower !== "false") {
+                                throw new SyntaxError(
+                                    `Field '${key}' requres a boolean value 'true'/'false' (omit a value to default to 'false')`
+                                );
+                            }
+                            (graphSettings[key] as boolean) = value === "false" ? false : true;
+                        }
+                        break;
+                  }
+
                     default: {
                         throw new SyntaxError(`Unrecognised field: ${key}`);
                     }

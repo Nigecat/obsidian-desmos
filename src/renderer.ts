@@ -138,6 +138,7 @@ export class Renderer {
                     xAxisNumbers: ${!graphSettings.hideAxisNumbers},
                     yAxisNumbers: ${!graphSettings.hideAxisNumbers},
                     showGrid: ${graphSettings.grid},
+                    polarMode: ${graphSettings.polarMode} || false,
                     // Desmos takes a value of 'false' for radians and 'true' for degrees
                     degreeMode: ${graphSettings.degreeMode === DegreeMode.Degrees},
                 };

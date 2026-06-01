@@ -25,6 +25,8 @@ export interface GraphSettings {
     xAxisLogarithmic: boolean;
     /** Whether the y-axis should be logarithmic, defaults to `false */
     yAxisLogarithmic: boolean;
+    /** Whether the graph should be polar, defaults to `false */
+    polarMode?: boolean;
     /** The default color to set all equations to.
      *  If this is not specified, each equation will be a random {@link ColorConstant} (assigned by Desmos).
      */
