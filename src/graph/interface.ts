@@ -63,16 +63,16 @@ export type Color = HexColor | ColorConstant;
 export type HexColor = string;
 
 export enum ColorConstant {
-    Red = "#ff0000",
-    Green = "#00ff00",
-    Blue = "#0000ff",
+    Red = "#c74440",
+    Green = "#388c46",
+    Blue = "#2d70b3",
 
-    Yellow = "#ffff00",
-    Magenta = "#ff00ff",
-    Cyan = "#00ffff",
+    Yellow = "#d99b00",
+    Magenta = "#d81b8a",
+    Cyan = "#21838f",
 
     Purple = "#6042a6",
-    Orange = "#ffa500",
+    Orange = "#fa7e19",
     Black = "#000000",
     White = "#ffffff",
 }
